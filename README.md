@@ -1,8 +1,8 @@
 # 🔋 Battery State of Health (SOH) Prediction
 
 A Machine Learning-based web application for predicting the State of Health (SOH) of Lithium-ion batteries using NASA battery degradation data.
-
 Machine Learning-based SOH prediction project
+
 ---
 
 ## 📌 Project Overview
