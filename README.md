@@ -51,7 +51,7 @@ Why Random Forest?
 
 ---
 
-## 🌐 Web Application
+## Model Development
 
 Built using:
 
@@ -61,7 +61,7 @@ Built using:
 
 Features:
 - User input for battery cycle parameters
-- Real-time SOH prediction
+- SOH prediction using trained Random Forest model
 - SOH degradation trend visualization
 
 ---
