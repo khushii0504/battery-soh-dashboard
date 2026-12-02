@@ -2,8 +2,7 @@
 
 A Machine Learning-based web application for predicting the State of Health (SOH) of Lithium-ion batteries using NASA battery degradation data.
 
-Deployed using Streamlit and hosted on Streamlit Cloud.
-
+Machine Learning-based SOH prediction project
 ---
 
 ## 📌 Project Overview
@@ -19,7 +18,7 @@ This project uses Machine Learning to estimate SOH based on battery cycle and ca
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 Source: NASA Prognostics Center of Excellence (PCoE)  
 Dataset: Li-ion Battery Aging Dataset  
@@ -56,7 +55,6 @@ Why Random Forest?
 
 Built using:
 
-- Streamlit
 - Scikit-learn
 - NumPy
 - Pandas
